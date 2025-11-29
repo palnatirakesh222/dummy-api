@@ -1,28 +1,14 @@
-
 {
-  "downloadBaseUrl": "https://dummy-files.com",
   "items": [
-    {
-      "documentId": "DOC-123",
-      "documentName": "SampleDocument.pdf",
-      "documentType": "pdf",
-      "citations": [
-        {
-          "file_path": "files/sample.pdf",
-          "text": "This is citation index 0",
-          "page_number": 2
-        },
-        {
-          "file_path": "files/sample.pdf",
-          "text": "This is citation index 1",
-          "page_number": 5
-        },
-        {
-          "file_path": "files/sample.pdf",
-          "text": "This is citation index 2",
-          "page_number": 9
-        }
-      ]
-    }
+    { "id": 1, "title": "File 1", "text": "This is highlight text for file 1" },
+    { "id": 2, "title": "File 2", "text": "This is highlight text for file 2" },
+    { "id": 3, "title": "File 3", "text": "This is highlight text for file 3" },
+    { "id": 4, "title": "File 4", "text": "This is highlight text for file 4" },
+    { "id": 5, "title": "File 5", "text": "This is highlight text for file 5" },
+    { "id": 6, "title": "File 6", "text": "This is highlight text for file 6" },
+    { "id": 7, "title": "File 7", "text": "This is highlight text for file 7" },
+    { "id": 8, "title": "File 8", "text": "This is highlight text for file 8" },
+    { "id": 9, "title": "File 9", "text": "This is highlight text for file 9" },
+    { "id": 10, "title": "File 10", "text": "This is highlight text for file 10" }
   ]
 }
