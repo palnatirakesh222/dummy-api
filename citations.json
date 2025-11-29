@@ -1,1 +1,28 @@
 
+{
+  "downloadBaseUrl": "https://dummy-files.com",
+  "items": [
+    {
+      "documentId": "DOC-123",
+      "documentName": "SampleDocument.pdf",
+      "documentType": "pdf",
+      "citations": [
+        {
+          "file_path": "files/sample.pdf",
+          "text": "This is citation index 0",
+          "page_number": 2
+        },
+        {
+          "file_path": "files/sample.pdf",
+          "text": "This is citation index 1",
+          "page_number": 5
+        },
+        {
+          "file_path": "files/sample.pdf",
+          "text": "This is citation index 2",
+          "page_number": 9
+        }
+      ]
+    }
+  ]
+}
